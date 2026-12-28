@@ -1,0 +1,11 @@
+GITHUB ABOUT (<= 350 chars):
+Standalone AI-coding ruleset (Claude Code & Codex) for low-hallucination research, literature reviews, and rigorous fact-checking. Includes citation audit guard, claim-consistency checker, 3 skills, 2 agents, and safe cross-platform installer.
+
+DETAILED DESCRIPTION:
+An L1 -> L2 -> L3 -> L4 harness engineered for evidence-backed research, study synthesis, and verification workflows. Includes citation_audit_guard.py (validates arXiv ID month bounds and flags uncited percentage claims), claim_consistency_check.py (detects dangling, unused, or stale [Sxx] source references), research_health_check.py, and canary_test.py. Provides 1:1 Claude Code & Codex parity, 3 skills (source-verification, counter-evidence-audit, citation-gate), 2 agents (citation-verifier, devils-advocate), RESEARCH_FACTCHECK_PLAYBOOK.md, and CITATION_CHECKLIST.template.md.
+
+TOPICS:
+claude-code, codex, research, fact-checking, hallucination-reduction, citations, ai-workflows
+
+AUTHOR:
+AirMamba23 (https://github.com/AirMamba23)

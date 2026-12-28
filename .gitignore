@@ -1,0 +1,20 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.bak
+
+# Local secrets & logs
+.env
+.env.*
+!.env.example
+*.log
+
+# Exceptions to a global gitignore
+!codex/AGENTS.md
