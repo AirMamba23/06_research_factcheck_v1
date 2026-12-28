@@ -1,37 +1,37 @@
-# Automatischer Installations-Prompt — Research, Analyse & Faktencheck v1.0
+# Automatic Installation Prompt — Research, Analysis & Fact-Checking v1.0
 
-Kopiere den folgenden Block 1:1 in **Claude Code** oder **Codex**, nachdem du dieses Repository geklont oder entpackt hast (im Ordner, in dem `install.py` liegt).
+Copy the following block 1:1 into **Claude Code** or **Codex** after you have cloned or unpacked this repository (in the folder that contains `install.py`).
 
 ---
 
 ```text
-Installiere das vorliegende Konzept "Research, Analyse & Faktencheck v1.0" (06_research_factcheck_v1) sauber und vollständig auf diesem System.
+Install the concept "Research, Analysis & Fact-Checking v1.0" (06_research_factcheck_v1) provided here cleanly and completely on this system.
 
-Vorgehen:
-1. Prüfe zuerst das aktuelle Verzeichnis und bestätige, dass `install.py`, `claude/` und `codex/` vorhanden sind.
-2. Erkenne das Betriebssystem (Windows vs. macOS/Linux) und den funktionierenden Python-3-Befehl (`py -3` auf Windows oder `python3` auf macOS/Linux).
-3. Führe zuerst die Selbstprüfung ohne Installation aus:
+Procedure:
+1. First check the current directory and confirm that `install.py`, `claude/`, and `codex/` are present.
+2. Detect the operating system (Windows vs. macOS/Linux) and the working Python 3 command (`py -3` on Windows or `python3` on macOS/Linux).
+3. First run the self-check without installing anything:
    - `<python> -B install.py --verify-only`
-   Wenn ein Check fehlschlägt, stoppe und melde den genauen Fehler.
-4. Führe anschließend einen Dry-Run aus:
+   If a check fails, stop and report the exact error.
+4. Then run a dry-run:
    - `<python> -B install.py --target all`
-   (Falls nur Claude oder nur Codex genutzt wird, setze `--target claude` oder `--target codex`.)
-5. Frage mich vor dem Überschreiben kurz nach Bestätigung, falls bestehende Dateien mit `OVERWRITE` markiert wurden.
-   Hinweis: `install.py --confirm` legt automatisch ein Backup aller überschriebenen Dateien im Home-Ordner unter `.ai_concept_backup_06_research_factcheck_v1_<zeitstempel>/` an.
-6. Installiere die Dateien an exakt die richtigen Zielpfade:
+   (If only Claude or only Codex is used, set `--target claude` or `--target codex`.)
+5. Before overwriting, briefly ask me for confirmation if existing files were marked with `OVERWRITE`.
+   Note: `install.py --confirm` automatically creates a backup of all overwritten files in the home folder under `.ai_concept_backup_06_research_factcheck_v1_<timestamp>/`.
+6. Install the files to exactly the right target paths:
    - `claude/` -> `~/.claude/` (Windows: `%USERPROFILE%\.claude\`)
    - `codex/` -> `~/.codex/` (Windows: `%USERPROFILE%\.codex\`)
    - `codex/skills/*` -> `~/.agents/skills/` (Windows: `%USERPROFILE%\.agents\skills\`)
-   Führe dazu `<python> -B install.py --target <claude|codex|all> --confirm` aus.
-7. Verifiziere nach der Kopie:
-   - Alle Dateien angekommen (ohne `__pycache__` / `*.pyc`)
-   - Health-Check (`research_health_check.py`) und `canary_test.py` grün
-   - Keine unbeteiligten Projekt- oder Git-Dateien verändert.
-8. Gib mir am Ende eine kurze Übersicht über: Zielpfade, Anzahl kopierter Dateien, ggf. Backup-Pfad, und den Hinweis auf `prompting/RESEARCH_FACTCHECK_PLAYBOOK.md`.
+   To do this, run `<python> -B install.py --target <claude|codex|all> --confirm`.
+7. After copying, verify:
+   - All files have arrived (without `__pycache__` / `*.pyc`)
+   - Health check (`research_health_check.py`) and `canary_test.py` are green
+   - No unrelated project or Git files were changed.
+8. At the end, give me a short overview of: target paths, number of copied files, backup path if applicable, and a pointer to `prompting/RESEARCH_FACTCHECK_PLAYBOOK.md`.
 ```
 
 ---
 
-> **Sicherheitshinweis:** Das Skript `install.py` hat **keine externen Abhängigkeiten**, lädt nichts aus dem Internet herunter und erstellt automatisch Backups, bevor eine bestehende Datei überschrieben wird.
+> **Security note:** The `install.py` script has **no external dependencies**, downloads nothing from the internet, and automatically creates backups before an existing file is overwritten.
 >
-> **Autor:** [AirMamba23](https://github.com/AirMamba23)
+> **Author:** [AirMamba23](https://github.com/AirMamba23)

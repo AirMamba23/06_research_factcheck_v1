@@ -1,14 +1,14 @@
-# Research, Analyse & Faktencheck — Playbook & Wissenschaftliche Basis
+# Research, Analysis & Fact-Checking — Playbook & Scientific Basis
 
-**Nicht in `CLAUDE.md`/`AGENTS.md` laden.**
+**Do not load into `CLAUDE.md`/`AGENTS.md`.**
 
-## Studien-Grundlage (2025–2026)
-- *HALLMARK* (`arXiv:2607.18360`): 2.526 BibTeX-Einträge, 14 Halluzinationstypen → **zweistufige Kaskade** (regelbasierter Parser + LLM-Judge) schlägt reine End-to-End-Prüfung.
-- *CiteAudit* (`arXiv:2602.23452`): Mehrstufige Verifikations-Pipeline (Metadaten → Retrieval → Urteil) gegen Ghost-Zitate.
-- *Why Your Deep Research Agent Fails?* (`arXiv:2601.22984`): Zwischenschritte (**Full Research Trajectory**) prüfen, bevor sich Halluzinationen aufsummieren.
-- *HalluLens* (`arXiv:2504.17550`, ACL): Klare Trennung zwischen **intrinsischen** und **extrinsischen** Halluzinationen.
-- *Citation-Bias-Audits* (arXiv 2025–2026): Halluzinierte Zitate bevorzugen systematisch berühmte Autoren → aktives Gegenbeweis- & Quellen-Audit.
+## Research Basis (2025–2026)
+- *HALLMARK* (`arXiv:2607.18360`): 2,526 BibTeX entries, 14 hallucination types → a **two-stage cascade** (rule-based parser + LLM judge) outperforms purely end-to-end checking.
+- *CiteAudit* (`arXiv:2602.23452`): Multi-stage verification pipeline (metadata → retrieval → judgment) against ghost citations.
+- *Why Your Deep Research Agent Fails?* (`arXiv:2601.22984`): Check intermediate steps (**full research trajectory**) before hallucinations compound.
+- *HalluLens* (`arXiv:2504.17550`, ACL): Clear separation between **intrinsic** and **extrinsic** hallucinations.
+- *Citation Bias Audits* (arXiv 2025–2026): Hallucinated citations systematically favor famous authors → active counter-evidence & source audit.
 
-## Startprompts (Copy-Paste)
-- **Studien-Recherche:** `Recherchiere [THEMA] ab [JAHR]. Nur abgerufene Primärquellen (nie aus dem Gedächtnis). Tagge FACT/INFERENCE/UNVERIFIED und suche aktiv Gegenbeweise.`
-- **Faktencheck:** `Prüfe [BERICHT.md] zweistufig mit citation_audit_guard.py + citation-verifier auf kaputte/erfundene IDs, nicht belegte Prozentangaben und fehlende Gegenstudien.`
+## Starter Prompts (Copy-Paste)
+- **Study research:** `Research [TOPIC] from [YEAR] onward. Retrieved primary sources only (never from memory). Tag FACT/INFERENCE/UNVERIFIED and actively search for counter-evidence.`
+- **Fact check:** `Check [REPORT.md] in two stages with citation_audit_guard.py + citation-verifier for broken/fabricated IDs, unsupported percentages, and missing opposing studies.`

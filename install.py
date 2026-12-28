@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
 # Author: AirMamba23 (https://github.com/AirMamba23)
-"""Standalone cross-platform installer for Research, Analyse & Faktencheck v1.0.
+"""Standalone cross-platform installer for Research, Analysis & Fact-Checking v1.0.
 
 Safe by default: runs in DRY-RUN mode unless --confirm is passed.
 Backs up existing files before overwriting when --confirm is used.
